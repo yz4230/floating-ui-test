@@ -11,6 +11,9 @@ importers:
       '@floating-ui/react':
         specifier: ^0.27.3
         version: 0.27.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      es-toolkit:
+        specifier: ^1.31.0
+        version: 1.31.0
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -642,6 +645,9 @@ packages:
 
   emoji-regex@9.2.2:
     resolution: {integrity: sha512-L18DaJsXSUk2+42pv8mLs5jJT2hqFkFE4j21wOmgbUqsZ2hL72NsUU785g9RXgo3s0ZNgVl42TiHp3ZtOv/Vyg==}
+
+  es-toolkit@1.31.0:
+    resolution: {integrity: sha512-vwS0lv/tzjM2/t4aZZRAgN9I9TP0MSkWuvt6By+hEXfG/uLs8yg2S1/ayRXH/x3pinbLgVJYT+eppueg3cM6tg==}
 
   esbuild@0.24.2:
     resolution: {integrity: sha512-+9egpBW8I3CD5XPe0n6BfT5fxLzxrlDzqydF3aviG+9ni1lDC/OvMHcxqEFV0+LANZG5R1bFMWfUrjVsdwxJvA==}
@@ -1567,6 +1573,8 @@ snapshots:
   emoji-regex@8.0.0: {}
 
   emoji-regex@9.2.2: {}
+
+  es-toolkit@1.31.0: {}
 
   esbuild@0.24.2:
     optionalDependencies:
